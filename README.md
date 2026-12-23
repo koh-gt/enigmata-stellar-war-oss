@@ -126,7 +126,7 @@ A small line at the edge of the title screen shows the song. Touch it for the wh
 
 ---
 
-## The games of Rosh
+## Roshan Gamage ([Github - kidgamez](https://github.com/kidgamez))
 
 | Game | Year | Where |
 | --- | --- | --- |
